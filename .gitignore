@@ -9,3 +9,4 @@ utils/
 .superset/.port
 .superset/config.local.json
 *.thtm
+agents.md
